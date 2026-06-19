@@ -1,0 +1,16 @@
+body {
+background-color: grey;
+}
+
+  h1 {
+    color: Pink;
+  }
+  p {
+    color: black; 
+  }
+h2  {
+    color: pink;
+  }
+h1 {text-align: center;}
+p {text-align: center;}
+h2 {text-align: center;}
